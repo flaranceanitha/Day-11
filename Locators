@@ -1,0 +1,37 @@
+1.  Write Xpath to find the buttons in https://www.tutorialspoint.com/selenium/practice/alerts.php
+By Text Content: 
+//button[text()='Alert']
+
+Using contains() for Partial Matches:
+//button[contains(@onclick,'showAlert')]
+
+Using starts-with():
+//button[starts-with(@onclick,'show')]
+//button[starts-with(@onclick,'my')]
+
+Using Logical Operators (AND, OR): For selecting an element using more than one attribute:
+//button[@type='button' and @onclick='showAlert()']
+//button[@onclick='myMessage()' or @onclick='showAlert()']
+
+
+
+2. Write CSS Selector for the elements in https://www.tutorialspoint.com/selenium/practice/selenium_automation_practice.php
+Using By ID:
+#name
+#email
+#gender
+#mobile
+#dob
+#subjects
+#hobbies
+#picture
+
+Using By Class:
+.form-control
+
+By Attribute:
+input[id='name']
+input[id='email']
+input[id='gender']
+label[for='mobile']
+input[id='mobile']
